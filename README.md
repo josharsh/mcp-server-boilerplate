@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/josharsh-mcp-server-boilerplate-badge.png)](https://mseep.ai/app/josharsh-mcp-server-boilerplate)
+
 # MCP Base
 
 A solid, foundational starting point for MCP projects. MCP Base is a production-ready, extensible template for building Model Context Protocol (MCP) servers in **Python**. Rapidly create, extend, and deploy MCP servers that expose tools, prompts, and resources to LLMs and agentic clients.
